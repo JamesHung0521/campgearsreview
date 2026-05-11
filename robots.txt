@@ -1,0 +1,15 @@
+# CampGearsReview.com robots.txt
+# https://campgearsreview.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://campgearsreview.com/sitemap.xml
+
+# Crawl-delay suggestion for respectful bots
+Crawl-delay: 1
+
+# Block common bot traffic patterns
+Disallow: /api/
+Disallow: /private/

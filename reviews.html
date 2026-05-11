@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO 基础标签 -->
+    <title>All Camping Gear Reviews | CampGearsReview.com</title>
+    <meta name="description" content="Browse all our camping gear reviews including tents, sleeping bags, backpacks, cooking equipment, lighting, and more. Find the perfect gear for your next outdoor adventure.">
+    <meta name="keywords" content="camping gear reviews, tent reviews, sleeping bag reviews, backpacking gear, outdoor equipment review, camping equipment">
+    <meta name="author" content="CampGearsReview.com">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="All Camping Gear Reviews">
+    <meta property="og:description" content="Browse all our camping gear reviews. Find the perfect gear for your next outdoor adventure.">
+    <meta property="og:url" content="https://campgearsreview.com/reviews.html">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://campgearsreview.com/reviews.html">
+    
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none">
+                    <path d="M18 6L4 28H32L18 6Z" fill="url(#tentGrad)" stroke="#2D5016" stroke-width="1.5"/>
+                    <path d="M18 6L10 18H26L18 6Z" fill="#FDF8F0" stroke="#2D5016" stroke-width="1"/>
+                    <circle cx="18" cy="14" r="2" fill="#E8751A"/>
+                    <defs>
+                        <linearGradient id="tentGrad" x1="18" y1="6" x2="18" y2="28">
+                            <stop offset="0%" style="stop-color:#3D6A22"/>
+                            <stop offset="100%" style="stop-color:#2D5016"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>CampGearsReview</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="reviews.html" class="active">All Reviews</a></li>
+                <li><a href="reviews.html?category=tents">Tents</a></li>
+                <li><a href="reviews.html?category=sleeping-bags">Sleeping Bags</a></li>
+                <li><a href="reviews.html?category=backpacks">Backpacks</a></li>
+                <li><a href="reviews.html?category=cooking">Cooking</a></li>
+            </ul>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="hero" style="padding: 140px 0 60px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Camping Gear Reviews</h1>
+                <p class="subtitle">Honest, in-depth reviews to help you choose the best camping and outdoor equipment for your adventures.</p>
+                
+                <!-- 搜索框 -->
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search reviews..." aria-label="Search reviews">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类导航 -->
+    <section class="section" style="padding-top: 0; margin-top: -40px;">
+        <div class="container">
+            <div class="categories-nav">
+                <a href="reviews.html" class="category-btn active">All Gear</a>
+                <a href="reviews.html?category=tents" class="category-btn">⛺ Tents</a>
+                <a href="reviews.html?category=sleeping-bags" class="category-btn">❄️ Sleeping Bags</a>
+                <a href="reviews.html?category=backpacks" class="category-btn">🎒 Backpacks</a>
+                <a href="reviews.html?category=cooking" class="category-btn">🔥 Cooking</a>
+                <a href="reviews.html?category=lighting" class="category-btn">🏮 Lighting</a>
+                <a href="reviews.html?category=furniture" class="category-btn">🪑 Furniture</a>
+                <a href="reviews.html?category=footwear" class="category-btn">🥾 Footwear</a>
+                <a href="reviews.html?category=accessories" class="category-btn">🔧 Accessories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 评测网格 -->
+    <section class="section">
+        <div class="container">
+            <p id="resultCount" style="color: var(--text-muted); margin-bottom: var(--spacing-lg);">Showing all reviews</p>
+            
+            <div class="gear-grid" id="reviewsGrid">
+                <!-- Reviews will be rendered by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Amazon Banner -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="affiliate-banner">
+                <h3>🛒 Find the Best Deals on Amazon</h3>
+                <p>We compare prices across retailers to help you find the best deals on quality camping gear.</p>
+                <a href="https://www.amazon.com/s?k=camping+tent&tag=campgears-20" class="btn" target="_blank" rel="nofollow noopener">Shop on Amazon →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="reviews.html">All Reviews</a></li>
+                        <li><a href="reviews.html?category=tents">Tents</a></li>
+                        <li><a href="reviews.html?category=sleeping-bags">Sleeping Bags</a></li>
+                        <li><a href="reviews.html?category=backpacks">Backpacks</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="reviews.html?category=cooking">Cooking Gear</a></li>
+                        <li><a href="reviews.html?category=lighting">Lighting</a></li>
+                        <li><a href="reviews.html?category=furniture">Furniture</a></li>
+                        <li><a href="reviews.html?category=footwear">Footwear</a></li>
+                        <li><a href="reviews.html?category=accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p style="color: rgba(253, 248, 240, 0.7); font-size: 0.9rem; line-height: 1.6;">
+                        CampGearsReview brings you honest, thorough reviews of camping and outdoor equipment.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 CampGearsReview.com. All rights reserved. As an Amazon Associate, we earn from qualifying purchases.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
